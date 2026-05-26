@@ -1,0 +1,6 @@
+{
+  "name": "Brainy Kids",
+  "description": "A productivity and thinking app for kids with interactive puzzles, coloring, and memory challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
